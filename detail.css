@@ -28,3 +28,29 @@
     align-items: start;
   }
 }
+
+#detail .info {
+  min-width: 0;
+}
+
+#detail dl {
+  margin: 0;
+}
+
+#detail dt {
+  margin-top: 12px;
+  color: var(--accent);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+#detail dt:first-child {
+  margin-top: 0;
+}
+
+#detail dd {
+  margin: 3px 0 0;
+  font-size: 0.9rem;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
