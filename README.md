@@ -18,9 +18,9 @@
 | API | 제공기관 | 대표 요청 주소(키 자리는 KEY) | 키 이름 | 쓰는 페이지 |
 |---|---|---|---|---|
 | TMDB | The Movie Database(TMDB) | https://api.themoviedb.org/3/movie/now_playing?api_key=KEY&language=ko-KR&region=KR | TMDB_KEY | 보드, 상세, 박스오피스(포스터) |
-| KOBIS | 영화진흥위원회 | https://www.kobis.or.kr/kobisopenapi/webservice/rest/boxoffice/searchDailyBoxOfficeList.json?key=KEY&targetDt=어제날짜 | KOBIS_KEY | 박스오피스 |
-| 카카오 로컬(키워드로 장소 검색) | 카카오 | https://dapi.kakao.com/v2/local/search/keyword.json?query=대전 영화관 (키는 요청 헤더 Authorization: KakaoAK KEY) | KAKAO_KEY | 플러스원(예정) |
-| OpenStreetMap 지도 퍼가기 | OpenStreetMap contributors | https://www.openstreetmap.org/export/embed.html?bbox=...&marker=위도,경도 (키 없음) | 없음 | 플러스원 지도(예정) |
+| KOBIS | 영화진흥위원회 | https://www.kobis.or.kr/kobisopenapi/webservice/rest/boxoffice/searchDailyBoxOfficeList.json?key=KEY&targetDt=20261205 | KOBIS_KEY | 박스오피스 |
+| 카카오 로컬(키워드로 장소 검색) | 카카오 | https://dapi.kakao.com/v2/local/search/keyword.json?query= (키는 요청 헤더 Authorization: KakaoAK KEY) | KAKAO_KEY | 플러스원(예정) |
+| OpenStreetMap 지도 퍼가기 | OpenStreetMap contributors | https://www.openstreetmap.org/export/embed.html?bbox=127.37,36.34,127.38,36.35&layer=mapnik&marker=36.345,127.375 (키 없음, 좌표는 카카오가 준 위도와 경도) | 없음 | 플러스원 지도(예정) |
 
 ## 기능 확인표
 | 기능 | 상태(완성, 일부, 없음) | 시연 방법 |
@@ -54,5 +54,6 @@
 ## 생성형 AI 사용 내역 (없으면 "없음")
 - 2026-12-05 / 13주차 과제(보드, 상세, 박스오피스) 코드 작성과 실습 과제 3 코드 통합에 대한 물음 질문 / 필수 기능 1~6번 코드와 화면 모양(CSS)을 어떻게 합쳐야 하는지 답을 받음 / 채택(일부 수정) / board.js, detail.js, boxoffice.js, index.html, board.css
 - 2026-12-04 / 기획서와 README 양식에 대한 물음 질문 요청 / 양식의 빈칸에 들어갈 내용을 받음 / 채택(내용을 확인하고 일부 고침) / plan/index.html, README.md
-- 2026-12-05 / 플러스원 아이디어(주변 영화관 찾기)에 쓸 API 발급 방법, 지도 표시 방법을 질문 / 카카오 로컬 API와 OpenStreetMap 방식을 설명받음 / 참고 / 해당 파일 없음
+- 2026-12-05 / 영화관을 지도에 어떻게 표시하고 어떻게 찾을지에 관한 아이디어를 질문 / 카카오 로컬 API와 OpenStreetMap 방식을 합치는 방식으로 설명받음 / 참고 / 해당 파일 없음
+- 2026-12-05 / 플러스원 아이디어(주변 영화관 찾기)에 쓸 API 발급 방법/ 카카오 로컬 API / 참고 / 해당 파일 없음
 - 2026-12-05 / 올리는 과정중(GitHub, 터미널 커밋) 오류 문구 해결 방법을 질문 / 사용 순서와 해결 방법을 설명받음 / 참고 / 해당 파일 없음
