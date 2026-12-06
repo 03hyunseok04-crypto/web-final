@@ -1,7 +1,7 @@
-/* 페이지: 박스오피스(boxoffice.html)   만든 사람: 이름(GitHub 아이디)
+/* 페이지: 박스오피스(boxoffice.html)   만든 사람: 이현석 2651055
    맡은 기능: 필수 6 KOBIS 박스오피스 + TMDB 영화 포스터 매칭
-   수업 밖 문법: 없음(있으면 그 줄 위에 // 출처: 주석)
-   생성형 AI 사용 기록: 없음 / 있으면 README.md의 생성형 AI 사용 내역에 */
+   수업 밖 문법: String replace(해당 줄 위에 출처 주석)
+   생성형 AI 사용 기록: 있음(README.md의 생성형 AI 사용 내역 참고) */
 
 // boxoffice.js : KOBIS 어제 박스오피스 불러오기(board.js의 기본형과 같은 짜임)
 async function loadBoxOffice() {
@@ -39,7 +39,7 @@ function renderBoxOffice(movies) {
   if (movies.length === 0) {
     setState(list, "empty", "어제 박스오피스 자료가 없습니다.");
   }
-  // TODO 필수 6: TMDB 영화 포스터 매칭을 만들어 여기서 부르기(파일 끝의 4단계 주석)
+  matchPosters(movies);
 }
 
 // formatNumber : 숫자(글자도 됨) ⇒ 천 단위 쉼표 글자(#2, #3과 같음)
@@ -71,3 +71,32 @@ function changeText(m) {
    주의: 영화가 10편이라 TMDB 요청도 10번입니다. for...of 안에서 한 편씩 await해도 됩니다
    (Promise.all로 한꺼번에 하는 방법은 수업 밖 문법이라 쓰면 출처 주석).
    샘플 모드에서는 가상 영화라 포스터가 없어 모두 대체 표지로 남습니다(키를 넣으면 실제 포스터). */
+
+async function findPoster(m) {
+  try {
+    const title = m.movieNm.replace("ㅣ", "|");
+    const data = await fetchJSON(tmdbUrl("search/movie", { query: title }));
+    const year = m.openDt.trim().slice(0, 4);
+    for (const r of data.results) {
+      const rYear = (r.release_date || "").slice(0, 4);
+      if (rYear === year) {
+        return r.poster_path;
+      }
+    }
+    return null;
+  } catch (err) {
+    return null;
+  }
+}
+
+async function matchPosters(movies) {
+  const slots = document.querySelectorAll(".bo-poster");
+  let i = 0;
+  for (const m of movies) {
+    const path = await findPoster(m);
+    if (path !== null) {
+      slots[i].innerHTML = `<img class="poster" src="${posterUrl(path, "w342")}" alt="${escapeHTML(m.movieNm)} 포스터">`;
+    }
+    i++;
+  }
+}

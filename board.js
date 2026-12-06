@@ -1,14 +1,12 @@
-/* 페이지: 박스오피스(boxoffice.html)   만든 사람: 이현석 2651055
-   맡은 기능: 필수 6 KOBIS 박스오피스 + TMDB 영화 포스터 매칭
+/* 페이지: 보드(index.html)   만든 사람: 이현석 2651055
+   맡은 기능: 필수 1 실시간 목록, 2 요청을 바꾸는 검색, 3 정렬 2가지, 5 찜과 찜 모두 지우기
    수업 밖 문법: 없음(있으면 그 줄 위에 // 출처: 주석)
-   생성형 AI 사용 기록: 있음(README.md의 생성형 AI 사용 내역 참고) 
-   과제 #3 코드(sortBy, getView, renderCards, 보드 클릭 리스너)를 재사용하고 4곳을 바꿈:
-   1. 데이터 ⇒ data.results.map(toMovie)  2. 찜 키 ⇒ loadLiked, saveLiked
-   3. 찜 기준 ⇒ 제목 대신 id  4. 상세 ⇒ detail.html?id=영화번호로 이동 */
+   생성형 AI 사용 기록: 있음(README.md의 생성형 AI 사용 내역 참고) */
 
 let movies = [];
 const liked = loadLiked();
 
+// board.js : 상영 중 목록 불러오기(기본형)
 async function loadNowPlaying() {
   const board = document.getElementById("board");
   setState(board, "loading", "영화 목록을 불러오는 중입니다.");
@@ -16,11 +14,12 @@ async function loadNowPlaying() {
     const data = await fetchJSON(tmdbUrl("movie/now_playing", { region: "KR" }));
     setState(board, "done", "");
     movies = data.results.map(toMovie);
-    refresh();
+    refresh();   // 0건이면 #3의 빈 결과 문구
   } catch (err) {
     setState(board, "error", "목록을 불러오지 못했습니다(" + err.message + ")");
   }
 }
+loadNowPlaying();
 
 async function loadSearch(keyword) {
   const board = document.getElementById("board");
@@ -58,14 +57,17 @@ function refresh() {
   renderCards(getView());
 }
 
+// renderCards : 영화 배열 ⇒ 보드에 간단한 카드를 그림(반환값 없음). #3의 renderCards로 바꿀 자리입니다
 function renderCards(list) {
   const board = document.getElementById("board");
   let html = "";
   for (const m of list) {
+    // 포스터가 없으면 대체 표지(제목 첫 글자)
     let poster = `<div class="poster-fallback">${escapeHTML(m.title[0])}</div>`;
     if (m.poster !== null) {
       poster = `<img class="poster" src="${posterUrl(m.poster, "w342")}" alt="${escapeHTML(m.title)} 포스터">`;
     }
+    // 평가가 하나도 없는 영화(평점 0)는 숫자 대신 "평점 없음"
     let rating = "평점 없음";
     if (m.rating > 0) {
       rating = m.rating.toFixed(1);
@@ -130,11 +132,6 @@ document.getElementById("clearLiked").addEventListener("click", () => {
   saveLiked(liked);
   refresh();
 });
-
-loadNowPlaying();
-// TODO 필수 2: 검색창에서 Enter를 치면 tmdbUrl("search/movie", { query: 검색어 })로 다시 불러와 그리기 o
-// TODO 필수 3: #2의 sortBy와 #3의 getView로 정렬 2가지 이상(검색 결과에도 적용) o
-// TODO 필수 5: #3의 찜(보드 클릭 리스너 하나)을 loadLiked, saveLiked와 영화 id로 옮기고 찜 모두 지우기 버튼 o
 
 /* 과제 #3 코드를 재사용할 때, 바꿔야 하는 4 곳(STARTER.md 7절과 같음)
    1. 데이터: movies 대신 data.results.map(toMovie)로 만든 배열
