@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>김태완 | 스파이더맨 영화 보드</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <div>
+        <h1>SPIDER-MAN MOVIE ARCHIVE</h1>
+        <p class="subtitle">컴퓨터융합학부 2651020 김태완 · TMDB 영화 API 연동</p>
+      </div>
+      <a href="../../index.html" class="back-btn">← 메인 보드로 돌아가기</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <form id="search-form" class="search-bar">
+      <input
+        type="text"
+        id="search-input"
+        value="스파이더맨"
+        placeholder="영화 제목을 입력하세요 (예: 스파이더맨, 베놈, 아이언맨)"
+        required
+      />
+      <button type="submit">검색</button>
+    </form>
+
+    <div id="status-message" class="status-message"></div>
+    <section id="movie-grid" class="movie-grid"></section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
