@@ -1,0 +1,4 @@
+.result { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit,minmax(min(240px,100%),1fr)); }
+.result article { padding: 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
+.result article h2 { font-size: 1.1rem; }
+.result article p { margin-bottom: 0; overflow-wrap: anywhere; }
