@@ -31,7 +31,7 @@
 | 4 상세 두 번째 호출(목록에 없던 정보 2개) | 완성 | 카드를 누르면 장르와 상영 시간이 나옴 |
 | 5 찜과 찜 모두 지우기 | 완성 | ♥를 누르면 찜 개수가 늘고 새로 고침해도 남음. 찜 모두 지우기를 누르면 모두 해제됨 |
 | 6 KOBIS 박스오피스 + TMDB 영화 포스터 매칭 | 완성 | 박스오피스 메뉴에서 10편의 순위가 먼저 보이고 포스터가 위에서부터 채워짐 |
-| 플러스원 페이지(키가 필요한 API) | 없음 | 14주차 전까지 추가 예정(지역을 입력하면 카카오 로컬 API로 영화관을 찾아 지도에 표시) |
+| 플러스원 페이지(키가 필요한 API) | 완성 | 14주차 전까지 추가 예정(지역을 입력하면 카카오 로컬 API로 영화관을 찾아 지도에 표시) |
 | 도전 과제(했다면 이름) | 없음 | |
 
 ## 주고받은 페이지
@@ -39,13 +39,19 @@
 
 | 받아 간 사람 아이디 | PR 링크 |
 |---|---|
-| | |
+|030-4aud |https://030-4aud.github.io/web-final/pages.html |
+|kimss07 |https://kimss07.github.io/web-final/pages.html |
+|ktw6678 |https://ktw6678.github.io/web-final/pages.html |
+|paruparuparuparu | |
 
 받은 PR(인바운드: 내 사이트 메뉴에 단 동료 페이지)
 
 | 보낸 사람 아이디 | 페이지 이름 | PR 링크 |
 |---|---|---|
-| | | |
+|030-4aud |그날의 영화 |https://03hyunseok04-crypto.github.io/web-final/pages/030-4aud/index.html |
+|kimss07 |공용 자전거 위치 공유 |https://03hyunseok04-crypto.github.io/web-final/pages/kimss07/index.html |
+|ktw6678 |스파이더맨 스네마 보드 |https://03hyunseok04-crypto.github.io/web-final/pages/ktw6678/index.html |
+|paruparuparuparu | | |
 
 ## 첫 사용자 의견과 고친 것
 - 받은 의견 3줄 : 아직 받지 않음(15주차 발표 전까지 채움)
