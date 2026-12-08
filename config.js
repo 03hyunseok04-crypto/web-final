@@ -5,5 +5,6 @@ const CONFIG = {
   PAGES: [                      // PR로 받아 Merge한 동료 페이지(받은 뒤 내가 한 줄씩 더함)
     { id: "ktw6678", name: "스파이더맨 시네마 보드" },
     { id: "kimss07", name: "공용 자전거 위치 공유" },
+    { id: "030-4aud", name: "그날의 영화표" },
   ]
 };
