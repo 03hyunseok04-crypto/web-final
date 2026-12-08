@@ -39,13 +39,19 @@
 
 | 받아 간 사람 아이디 | PR 링크 |
 |---|---|
-| | |
+|030-4aud |https://030-4aud.github.io/web-final/pages.html |
+|kimss07 |https://kimss07.github.io/web-final/pages.html |
+|ktw6678 |https://ktw6678.github.io/web-final/pages.html |
+|paruparuparuparu | |
 
 받은 PR(인바운드: 내 사이트 메뉴에 단 동료 페이지)
 
 | 보낸 사람 아이디 | 페이지 이름 | PR 링크 |
 |---|---|---|
-| | | |
+|030-4aud |그날의 영화 |https://03hyunseok04-crypto.github.io/web-final/pages/030-4aud/index.html |
+|kimss07 |공용 자전거 위치 공유 |https://03hyunseok04-crypto.github.io/web-final/pages/kimss07/index.html |
+|ktw6678 |스파이더맨 스네마 보드 |https://03hyunseok04-crypto.github.io/web-final/pages/ktw6678/index.html |
+|paruparuparuparu | | |
 
 ## 첫 사용자 의견과 고친 것
 - 받은 의견 3줄 : 아직 받지 않음(15주차 발표 전까지 채움)
