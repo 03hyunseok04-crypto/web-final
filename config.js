@@ -6,6 +6,8 @@ const CONFIG = {
     { id: "ktw6678", name: "스파이더맨 시네마 보드" },
     { id: "kimss07", name: "공용 자전거 위치 공유" },
     { id: "030-4aud", name: "그날의 영화표" },
-    { id: "paruparuparuparu", name: "대전 관광지" }
+    { id: "paruparuparuparu", name: "대전 관광지" },
+    { id: "hagg0707", name: "도서검색" },
+    { id: "juntaebang882", name: "대전 맛집 검색" },
   ]
 };
