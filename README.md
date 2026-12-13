@@ -3,7 +3,7 @@
 - 만든 사람 : 이현석 2651055 (03hyunseok04-crypto)
 - 사이트 주소 : https://03hyunseok04-crypto.github.io/web-final/
 - 저장소 주소 : https://github.com/03hyunseok04-crypto/web-final
-- Velog 글 : 작성 예정
+- Velog 글 : 작성 
 - 키 관리 : 키는 keys.js에 적어 저장소에 함께 올립니다(공개). 브라우저가 부르는 키는 어떻게 해도 배포 사이트에서 보이므로 무료 교육용 키만 씁니다.
 
 ## 페이지
@@ -42,7 +42,9 @@
 |030-4aud |https://030-4aud.github.io/web-final/pages.html |
 |kimss07 |https://kimss07.github.io/web-final/pages.html |
 |ktw6678 |https://ktw6678.github.io/web-final/pages.html |
-|paruparuparuparu | |
+|paruparuparuparu | github.com/paruparuparuparu/web-final |
+|hagg0707 | github.com/hagg0707/web-final|
+|juntaebang882 | github.com/juntaebang882/web-final|
 
 받은 PR(인바운드: 내 사이트 메뉴에 단 동료 페이지)
 
@@ -51,11 +53,18 @@
 |030-4aud |그날의 영화 |https://03hyunseok04-crypto.github.io/web-final/pages/030-4aud/index.html |
 |kimss07 |공용 자전거 위치 공유 |https://03hyunseok04-crypto.github.io/web-final/pages/kimss07/index.html |
 |ktw6678 |스파이더맨 스네마 보드 |https://03hyunseok04-crypto.github.io/web-final/pages/ktw6678/index.html |
-|paruparuparuparu | | |
+|paruparuparuparu |대전 영화 나들이 | https://03hyunseok04-crypto.github.io/web-final/pages/paruparuparuparu/index.html|
+|hagg0707 |도서 검색 | https://03hyunseok04-crypto.github.io/web-final/pages/hagg0707/index.html|
+|juntaebang882 |전국 식당 찾기|https://03hyunseok04-crypto.github.io/web-final/pages/juntaebang882/index.html |
 
 ## 첫 사용자 의견과 고친 것
-- 받은 의견 3줄 : 아직 받지 않음(15주차 발표 전까지 채움)
-- 고친 것 1개 : 아직 없음
+- 받은 의견 3줄 : 
+	• "주변 영화관 목록이 텍스트로만 나와서 내 위치에서 얼마나 떨어져 있는지, 어디쯤 있는지 파악하기 어렵습니다."
+	• "검색된 영화관들의 정확한 위치를 한눈에 볼 수 있는 지도가 함께 표시되면 좋겠습니다."
+	• "영화관 이름을 봐도 정확한 길 찾기나 위치 확인을 위해 지도 앱을 따로 켜야 해서 번거롭습니다."
+
+- 고친 것 1개 :
+- 기존에는 카카오 로컬 API를 통해 주변 영화관 정보만 불러왔으나, 사용자 피드백을 반영하여 OpenStreetMap 기반의 지도를 연동하고 검색된 영화관의 위치를 지도 위에 표기가 되도록 직관적으로 표기 기능을 개선했습니다
 
 ## 생성형 AI 사용 내역 (없으면 "없음")
 - 2026-12-04 / 기획서와 README 양식에 대한 물음 질문 요청 / 양식의 빈칸에 들어갈 내용을 받음 / 채택(내용을 확인하고 일부 참고) / plan/index.html, README.md
