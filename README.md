@@ -53,8 +53,8 @@
 |030-4aud |그날의 영화 |https://03hyunseok04-crypto.github.io/web-final/pages/030-4aud/index.html |
 |kimss07 |공용 자전거 위치 공유 |https://03hyunseok04-crypto.github.io/web-final/pages/kimss07/index.html |
 |ktw6678 |스파이더맨 스네마 보드 |https://03hyunseok04-crypto.github.io/web-final/pages/ktw6678/index.html |
-|paruparuparuparu |대전 영화 나들이 | https://03hyunseok04-crypto.github.io/web-final/pages/paruparuparuparu/index.html|
-|hagg0707 |도서 검색 | https://03hyunseok04-crypto.github.io/web-final/pages/hagg0707/index.html|
+|paruparuparuparu |대전 영화 나들이 | https://03hyunseok04-crypto.github.io/web-final/pages/paruparuparuparu/index.html |
+|hagg0707 |도서 검색 | https://03hyunseok04-crypto.github.io/web-final/pages/hagg0707/index.html |
 |juntaebang882 |전국 식당 찾기|https://03hyunseok04-crypto.github.io/web-final/pages/juntaebang882/index.html |
 
 ## 첫 사용자 의견과 고친 것
